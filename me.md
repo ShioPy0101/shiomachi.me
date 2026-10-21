@@ -53,6 +53,7 @@
 ## イベント
 * 2022 技育CAMP
 * 2024 技育博
+* JPHACKS 2026（大阪会場A日程）https://github.com/jphacks/os_2606
 
 ## 就業型インターン / アルバイト
 
