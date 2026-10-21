@@ -45,14 +45,12 @@
 
 * 2022 基本情報技術者試験合格
 
-## 競技イベント
+## 競技イベント / ハッカソン
 
 * 2021 日本情報オリンピック予選Bランク
-* 2026 MIXI Git Challenge #16
-
-## イベント
 * 2022 技育CAMP
 * 2024 技育博
+* 2026 MIXI Git Challenge #16
 * JPHACKS 2026（大阪会場A日程）https://github.com/jphacks/os_2606
 
 ## 就業型インターン / アルバイト
